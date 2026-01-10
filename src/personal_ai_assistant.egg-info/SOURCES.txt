@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+src/personal_ai_assistant/__init__.py
+src/personal_ai_assistant.egg-info/PKG-INFO
+src/personal_ai_assistant.egg-info/SOURCES.txt
+src/personal_ai_assistant.egg-info/dependency_links.txt
+src/personal_ai_assistant.egg-info/requires.txt
+src/personal_ai_assistant.egg-info/top_level.txt
+src/personal_ai_assistant/chains/__init__.py
+src/personal_ai_assistant/chains/chat_chain.py
+src/personal_ai_assistant/chains/session_memory.py
+src/personal_ai_assistant/config/__init__.py
+src/personal_ai_assistant/config/prompt.py
+src/personal_ai_assistant/llm/__init__.py
+src/personal_ai_assistant/llm/ollama_client.py
+src/personal_ai_assistant/ui/__init__.py

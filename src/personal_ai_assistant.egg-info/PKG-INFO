@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: personal_ai_assistant
+Version: 0.1.0
+Summary: Add your description here
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: gradio>=6.3.0
+Requires-Dist: jupyterlab>=4.5.1
+Requires-Dist: langchain>=1.2.3
